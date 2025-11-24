@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "name": "my-app",
+  "description": "My first Node.js app",
+  "main": "server.js",
+  "author": "John Doe",
+  "license": "MIT",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
